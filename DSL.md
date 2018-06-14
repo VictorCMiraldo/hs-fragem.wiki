@@ -10,3 +10,6 @@
       - Window size
       - Overlap
     - Domain knowledge: ad-hoc (try your own music theory) 
+  - Pattern candidates 
+    - based on fractal dimensions
+
