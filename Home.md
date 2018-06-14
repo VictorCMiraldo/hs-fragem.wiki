@@ -7,13 +7,14 @@ Quantised midi files
 
 # Music Representation
 Vanilla: [(TimeSignature, [Notes])] 
+
 Comprehensive: [([Expression], [Notes])]
 
 # Fractal dimension
 Zoom-in -> Calculate Mass -> Ratio
 
 # DSL
-Types and Functions and Examples
+[Types and Functions and Examples](DSL)
 
 # Quick Start
 
