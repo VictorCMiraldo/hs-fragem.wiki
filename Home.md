@@ -25,6 +25,9 @@ Music piece => Voice => Sections => Measures = list of Notes
 # Reduction analysis (zooming in and out)
 * Based on Local Metric
 * Based on Beat Metric
+* Based on Accent/Dynamics Data
+* Based on Transformation
+* Based on Annotation
 
 # Fractal Dimension
 Intuition: Fractal dimension measures the roughness of surfaces. As is often the case, by eyeballing sheet music, we see different degrees of roughness from different melodic lines. This roughness can be measured via how much details(mass) we "see" when we zoom in. To align with the visual intuition from sheet music representation, we use the Euclidean distance between notes as a measurement of mass.
