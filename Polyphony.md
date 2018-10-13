@@ -5,7 +5,11 @@ With the simplest case of two voices, the equation for calculating the volume is
 
 ![f2] 
 
+![f3]
+
 [f2]: https://latex.codecogs.com/svg.latex?y%3Dx%5E2
+
+[f3]: http://latex.codecogs.com/gif.latex?1+sin(x)
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=Area=\frac{1}{2}sin\theta(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
 
