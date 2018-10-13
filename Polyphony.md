@@ -5,15 +5,38 @@ With the simplest case of two voices, the equation for calculating the volume is
 
 [f1]: http://latex.codecogs.com/gif.latex?Area=\frac{1}{2}sin\theta(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
 
-In this way, 
-The theta in the equation is a voice distance parameter, where we control 
+- a0: pitch height from voice 1 at time point 0
+- b0: pitch height from voice 2 at time point 0
+a1: pitch height from voice 1 at time point 1
+b1: pitch height from voice 2 at time point 1
+theta: a voice distance parameter, where we can assign different weights to different pairs of voices. For example, if we want to put more focus on changes in the inner voices of SATB, we should assign a larger theta value between S and A. 
 
-For a derivation of the calculus, please see at the end. 
+By computing the volume using this formula (eqv to Note Mass in the monophonic case) at different zooming levels given a window, taking the ratios between the two volume values, we obtain the fractal dimension of the volume for this window. And by performing these procedures on all the windows in the piece, we obtain a time series of fractal dimensions. These are identical to the monophonic case, only with a different equation to calculate the note mass. 
 
-_________________________________________Old__________________________________________
-(Lead to main changes in Math/Integral.hs)
+Geometrically, the fractal dimensions correspond to changes between the coarser and finer surfaced volume (note mass) spanned by the polyphonic piece. In more details, first the sizes of volumes (note mass) change while the relationship between the notes in the two voices changes. Then according to the different levels of details where we examine the piece, we obtain the ratios between the volumes which are covered by a rougher surface (covered by lots of linear planes) vs by a smoother one (covered by less linear planes). 
+
+Analytical: Although defined and derived from geometric intuitions and principles, we gladly see the obtained equation also stands on numeric grounds. First, we see different degrees of symmetric mixing (the square and cube terms) between the two voices in the obtained equation above. Second, the coefficients automatically assign larger weights (1/2) to absolute pitch and relative changes, and fewer weights (1/3) to the relative changes only term. 
+
+We can explain our model both in geometric terms and analytically/numerically!
+
+
+***
+
+
+For a derivation of the calculus:
+In the simplest case of theta = 90<sup>o</sup>, we compute the area of the orthogonal triangle enclosed by the two pitch axies and integrate the area of the triangle over time:
+[!f2] 
+With changing theta, we only need to project one edge of the triangle using the sin function. And because theta is irrelevant to the time, it does not change the formula of the integration, which gives us:
+[!f1]
+
+
+[f2]: http://latex.codecogs.com/gif.latex?\int_{t}^{0}\frac{1}{2}(b_0(1-x)+b_1x)(a_0(1-x)+a_1x)dx
+
+***
 
 # First version (deprecated)
+(Lead to main changes in Math/Integral.hs)
+
 To extend our measurement of the visual elements of the sheet music from the monophonic to the polyphonic cases, we embark on the journey to the 2-d land: the areas enclosed by the two voices will be our new notion of "notesMass" in the polyphonic music. 
 
 ## Compute
