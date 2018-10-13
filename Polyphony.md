@@ -3,7 +3,7 @@ Tp extend the fractal dimension measurement to polyphonic voices, we calculate t
 With the simplest case of two voices, the equation for calculating the volume is:
 ![f1]
 
-[f1]: http://latex.codecogs.com/gif.latex?Area=\frac{1}{2}sin\theta(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
+[f1]: http://latex.codecogs.com/gif.latex?Area=\frac{1}{2}sin^2\theta(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
 
 - a0: pitch height from voice 1 at time point 0
 - b0: pitch height from voice 2 at time point 0
@@ -26,12 +26,17 @@ We can explain our model both in geometric terms and analytically/numerically!
 For a derivation of the calculus:
 In the simplest case of theta = 90<sup>o</sup>, we compute the area of the orthogonal triangle enclosed by the two pitch axies and integrate the area of the triangle over time:
 ![f2] 
+
+To integrate this polynomical, we have:
+![f3]
+
 With changing theta, we only need to project one edge of the triangle using the sin function. And because theta is irrelevant to the time, it does not change the formula of the integration, which gives us:
+
 ![f1]
 
 
 [f2]: http://latex.codecogs.com/gif.latex?\int_{t}^{0}\frac{1}{2}(b_0(1-x)+b_1x)(a_0(1-x)+a_1x)dx
-
+[f3]: http://latex.codecogs.com/gif.latex?Area=\frac{1}{2}(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
 ***
 
 # First version (deprecated)
