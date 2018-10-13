@@ -1,3 +1,16 @@
+Tp extend the fractal dimension measurement to polyphonic voices, we calculate the volume enclosed by m notes and the time axis, as illustrated here: https://goo.gl/73RJBC
+
+With the simplest case of two voices, the equation for calculating the volume is:
+![f1]
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=Area=\frac{1}{2}
+
+In this way, 
+The theta in the equation is a voice distance parameter, where we control 
+
+For a derivation of the calculus, please see at the end. 
+
+_________________________________________Old__________________________________________
 (Lead to main changes in Math/Integral.hs)
 
 # Two voices
