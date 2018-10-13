@@ -7,9 +7,9 @@ With the simplest case of two voices, the equation for calculating the volume is
 
 - a0: pitch height from voice 1 at time point 0
 - b0: pitch height from voice 2 at time point 0
-a1: pitch height from voice 1 at time point 1
-b1: pitch height from voice 2 at time point 1
-theta: a voice distance parameter, where we can assign different weights to different pairs of voices. For example, if we want to put more focus on changes in the inner voices of SATB, we should assign a larger theta value between S and A. 
+- a1: pitch height from voice 1 at time point 1
+- b1: pitch height from voice 2 at time point 1
+- theta: a voice distance parameter, where we can assign different weights to different pairs of voices. For example, if we want to put more focus on changes in the inner voices of SATB, we should assign a larger theta value between S and A. 
 
 By computing the volume using this formula (eqv to Note Mass in the monophonic case) at different zooming levels given a window, taking the ratios between the two volume values, we obtain the fractal dimension of the volume for this window. And by performing these procedures on all the windows in the piece, we obtain a time series of fractal dimensions. These are identical to the monophonic case, only with a different equation to calculate the note mass. 
 
@@ -25,9 +25,9 @@ We can explain our model both in geometric terms and analytically/numerically!
 
 For a derivation of the calculus:
 In the simplest case of theta = 90<sup>o</sup>, we compute the area of the orthogonal triangle enclosed by the two pitch axies and integrate the area of the triangle over time:
-[!f2] 
+![f2] 
 With changing theta, we only need to project one edge of the triangle using the sin function. And because theta is irrelevant to the time, it does not change the formula of the integration, which gives us:
-[!f1]
+![f1]
 
 
 [f2]: http://latex.codecogs.com/gif.latex?\int_{t}^{0}\frac{1}{2}(b_0(1-x)+b_1x)(a_0(1-x)+a_1x)dx
