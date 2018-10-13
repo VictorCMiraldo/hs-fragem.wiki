@@ -2,6 +2,7 @@ Tp extend the fractal dimension measurement to polyphonic voices, we calculate t
 
 With the simplest case of two voices, the equation for calculating the volume is:
 ![f1]
+- <img src="https://latex.codecogs.com/gif.latex?O_t=\text { Onset event at time bin } t " /> 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=Area=\frac{1}{2}sin\theta(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
 
