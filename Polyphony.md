@@ -1,4 +1,4 @@
-Tp extend the fractal dimension measurement to polyphonic voices, we calculate the volume enclosed by m notes and the time axis, as illustrated here: https://goo.gl/73RJBC
+To extend the fractal dimension measurement to polyphonic voices, we calculate the volume enclosed by m notes and the time axis, as illustrated here: https://goo.gl/73RJBC
 
 With the simplest case of two voices, the equation for calculating the volume is:
 ![f1]
