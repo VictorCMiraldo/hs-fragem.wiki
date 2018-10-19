@@ -25,7 +25,7 @@ where
 
 [f11]:http://latex.codecogs.com/gif.latex?K_2=(a_0b_1-a_1b_0)cos\theta+b_0{\Delta}b+a_0{\Delta}a
 
-[f10]:http://latex.codecogs.com/gif.latex?G=2(2{\Delta}a{\Delta}bcos\theta+{\Delta}b^2+{\Delta}a^2)\sqrt{((2{\Delta}a{\Delta}b)cos\theta+{\Delta}b^2+{\Delta}a^2}
+[f10]:http://latex.codecogs.com/gif.latex?G=2({\Delta}b^2+{\Delta}a^2+2{\Delta}a{\Delta}bcos\theta)\sqrt{(2{\Delta}a{\Delta}bcos\theta+{\Delta}b^2+{\Delta}a^2}
 
 - a0: pitch height from voice 1 at time point 0
 - b0: pitch height from voice 2 at time point 0
