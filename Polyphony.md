@@ -17,13 +17,13 @@ where
 
 [f1]: http://latex.codecogs.com/gif.latex?V=\frac{1}{2}sin^2\theta(a_0b_0+(\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0))|^t_0)
 
-[f6]:http://latex.codecogs.com/gif.latex?Area=\frac{U\ln\left(\left|\sqrt{1+\frac{K^2}{U}}+\frac{K}{\sqrt{U}}\right|\right)}{K}+\frac{K\sqrt{U}\sqrt{\frac{K^2}{U}+1}}{K}
+[f6]:http://latex.codecogs.com/gif.latex?Area=\frac{1}{G}\left(U\ln\left(\left|\sqrt{1+\frac{K^2}{U}}+\frac{K}{\sqrt{U}}\right|\right)}+K\sqrt{U}\sqrt{\frac{K^2}{U}+1}\right)
 
 [f7]:http://latex.codecogs.com/gif.latex?M=(a_0b_1-a_1b_0)cos\theta+b_0{\Delta}b+a_0{\Delta}a
 
 [f8]:http://latex.codecogs.com/gif.latex?U=-a_0^2b_1^2+(4a_0^2-2a_0a_1)b_0b_1+(-a_1^2+4a_0a_1-4a_0^2)b_0^2)cos\theta^2+b_0(-4a_0b_1^2+(4a_1+4a_0)b_0b_1-4a_1b_0^2)cos\theta+a_0^2b_1^2-2a_0a_1b_0b_1+a_1^2b_0^2
 
-[f9]:http://latex.codecogs.com/gif.latex?K=2(a_1-a_0)(b_1-b_0)cos\theta+(b_1-b_0)^2+(a_1-a_0)^2)x+(a_0b_1-a_1b_0)cos\theta+b_0b_1-b_0^2+a_0a_1-a_0^2
+[f9]:http://latex.codecogs.com/gif.latex?K=2(a_1-a_0)(b_1-b_0)cos\theta+(b_1-b_0)^2+(a_1-a_0)^2)x+({a_0}{b_1}-{a_1}{b_0})cos\theta+{b_0}{b_1}-{b_0}^2+{a_0}{a_1}-{a_0}^2
 
 [f10]:http://latex.codecogs.com/gif.latex?G=2(2(a_1-a_0)(b_1-b_0)cos\theta+(b_1-b_0)^2+(a_1-a_0)^2)\sqrt{((2a_1-2a_0)b_1+(2a_0-2a_1)b_0)cos\theta+b_1^2-2b_0b_1+b_0^2+a_1^2-2a_0a_1+a_0^2}
 
