@@ -13,11 +13,11 @@ where
 
 ![f9]
 
-[f1]: http://latex.codecogs.com/gif.latex?Volume=\frac{1}{2}sin^2\theta (a_0b_0 + (\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0))|^t_0)
+[f1]: http://latex.codecogs.com/gif.latex?Volume=\frac{1}{2}sin^2\theta(a_0b_0+(\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0))|^t_0)
 
-[f6]:http://latex.codecogs.com/gif.latex?Area=\frac{M ln abs(\sqrt(1+\frac{W}{M})+\frac{W}{\sqrt{M}) + \sqrt(M)W}{2\delta l^2}
+[f6]:http://latex.codecogs.com/gif.latex?Area=\frac{M ln abs(\sqrt(1+\frac{W}{M})+\frac{W}{\sqrt{M})+\sqrt(M)W}{2\delta l^2}
 
-[f7]:http://latex.codecogs.com/gif.latex?M=()cos\theta+b_0 \delta b + a_0 \delta a
+[f7]:http://latex.codecogs.com/gif.latex?M=()cos\theta+b_0{\delta}b+a_0{\delta}a
 
 [f8]:http://latex.codecogs.com/gif.latex?\delta l = \sqrt{\delta a^2 + \delta b^2}
 
