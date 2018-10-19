@@ -17,11 +17,11 @@ where
 
 [f1]: http://latex.codecogs.com/gif.latex?V=\frac{1}{2}sin^2\theta(a_0b_0+(\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0))|^t_0)
 
-[f6]:http://latex.codecogs.com/gif.latex?Area=\frac{1}{G}\left(U\ln\left(\left|\sqrt{1+\frac{(K_1x+K_2)^2}{U}}+\frac{K_1x+K_2}{\sqrt{U}}\right|\right)+K\sqrt{U}\sqrt{\frac{K^2}{U}+1}\right)
+[f6]:http://latex.codecogs.com/gif.latex?Area=\frac{1}{G}\left(U\ln\left(\left|\sqrt{1+\frac{(K_1x+K_2)^2}{U}}+\frac{K_1x+K_2}{\sqrt{U}}\right|\right)+(K_1x+K_2)\sqrt{U}\sqrt{\frac{(K_1x+K_2)^2}{U}+1}\right)
 
-[f8]:http://latex.codecogs.com/gif.latex?U=-a_0^2b_1^2+(4a_0^2-2a_0a_1)b_0b_1+(-a_1^2+4a_0a_1-4a_0^2)b_0^2)cos\theta^2+4b_0(-a_0b_1^2+(a_1+a_0)b_0b_1-a_1b_0^2)cos\theta+(a_0b_1-a_1b_0)^2
+[f8]:http://latex.codecogs.com/gif.latex?U=-a_0^2b_1^2+2(2a_0(a_0-a_1)b_0b_1-(a_1-2a_0)^2b_0^2)cos\theta^2+4b_0(-a_0b_1^2+(a_1+a_0)b_0b_1-a_1b_0^2)cos\theta+(a_0b_1-a_1b_0)^2
 
-[f9]:http://latex.codecogs.com/gif.latex?K_1=2{\Delta}a{\Delta}bcos\theta+{\Delta}b^2+{\Delta}a^2)
+[f9]:http://latex.codecogs.com/gif.latex?K_1=2{\Delta}a{\Delta}bcos\theta+{\Delta}b^2+{\Delta}a^2
 
 [f11]:http://latex.codecogs.com/gif.latex?K_2=(a_0b_1-a_1b_0)cos\theta+b_0{\Delta}b+a_0{\Delta}a
 
