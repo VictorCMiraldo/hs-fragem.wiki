@@ -1,9 +1,13 @@
 To extend the fractal dimension measurement to polyphonic voices, we calculate the volume enclosed by m notes and the time axis, as illustrated here: https://goo.gl/73RJBC
 
-With the simplest case of two voices, the equation for calculating the volume is:
+With the simplest case of two voices, the equation for calculating the volume and area are:
 ![f1]
 
-[f1]: http://latex.codecogs.com/gif.latex?Area=\frac{1}{2}sin^2\theta(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
+![f5]
+
+[f1]: http://latex.codecogs.com/gif.latex?Volume=\frac{1}{2}sin^2\theta(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
+
+[f5]: http://latex.codecogs.com/gif.latex?Area=\dfrac{\left(a_0b_1-a_1b_0\right)^2\ln\left(\left|\sqrt{\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2}\sqrt{\left(\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x^2+2\left(b_0\left(b_1-b_0\right)+a_0\left(a_1-a_0\right)\right)x+b_0^2+a_0^2}+\left(\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x+b_0b_1-b_0^2+a_0\left(a_1-a_0\right)\right|\right)+\sqrt{\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2}\left(\left(\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x+b_0b_1-b_0^2+a_0\left(a_1-a_0\right)\right)\sqrt{\left(\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x^2+2\left(b_0\left(b_1-b_0\right)+a_0\left(a_1-a_0\right)\right)x+b_0^2+a_0^2}}{2\left(\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)^\frac{3}{2}}
 
 - a0: pitch height from voice 1 at time point 0
 - b0: pitch height from voice 2 at time point 0
@@ -34,9 +38,15 @@ With changing theta, we only need to project one edge of the triangle using the 
 
 ![f1]
 
+In this case of the area, the initial expression can be obtained similarly:
+![f4]
+
+But the manual calculation can be so tedious that we used [automation](https://www.integral-calculator.com/) instead. 
+
 
 [f2]: http://latex.codecogs.com/gif.latex?\int_{t}^{0}\frac{1}{2}(b_0(1-x)+b_1x)(a_0(1-x)+a_1x)dx
-[f3]: http://latex.codecogs.com/gif.latex?Area=\frac{1}{2}(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
+[f3]: http://latex.codecogs.com/gif.latex?Volume=\frac{1}{2}(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
+[f4]: http://latex.codecogs.com/gif.latex?Area=\int_{t}^{0}\sqrt((b_0 + (b_1-b_0)x)^2+(a_0 + (a_1-a_0)x)^2dx
 ***
 
 # First version (deprecated)
