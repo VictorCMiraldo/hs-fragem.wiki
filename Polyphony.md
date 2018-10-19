@@ -13,13 +13,19 @@ where
 
 ![f9]
 
+![f10]
+
 [f1]: http://latex.codecogs.com/gif.latex?V=\frac{1}{2}sin^2\theta(a_0b_0+(\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0))|^t_0)
 
-[f6]:http://latex.codecogs.com/gif.latex?Area=\frac{Mln(abs(\sqrt{1+\frac{W}{M}}+\frac{W}{\sqrt{M}})+\sqrt{M}W}{2{\delta}l^2}
+[f6]:http://latex.codecogs.com/gif.latex?Area=\frac{U\ln\left(\left|\sqrt{1+\frac{K^2}{U}}+\frac{K}{\sqrt{U}}\right|\right)}{K}+\frac{K\sqrt{U}\sqrt{\frac{K^2}{U}+1}}{K}
 
 [f7]:http://latex.codecogs.com/gif.latex?M=(a_0b_1-a_1b_0)cos\theta+b_0{\Delta}b+a_0{\Delta}a
 
-[f8]:http://latex.codecogs.com/gif.latex?{\Delta}l=\sqrt{{\Delta}a^2+{\Delta}b^2}
+[f8]:http://latex.codecogs.com/gif.latex?U=-a_0^2b_1^2+(4a_0^2-2a_0a_1)b_0b_1+(-a_1^2+4a_0a_1-4a_0^2)b_0^2)cos\theta^2+b_0(-4a_0b_1^2+(4a_1+4a_0)b_0b_1-4a_1b_0^2)cos\theta+a_0^2b_1^2-2a_0a_1b_0b_1+a_1^2b_0^2
+
+[f9]:http://latex.codecogs.com/gif.latex?K=2(a_1-a_0)(b_1-b_0)cos\theta+(b_1-b_0)^2+(a_1-a_0)^2)x+(a_0b_1-a_1b_0)cos\theta+b_0b_1-b_0^2+a_0a_1-a_0^2
+
+[f10]:http://latex.codecogs.com/gif.latex?G=2(2(a_1-a_0)(b_1-b_0)cos\theta+(b_1-b_0)^2+(a_1-a_0)^2)\sqrt{((2a_1-2a_0)b_1+(2a_0-2a_1)b_0)cos\theta+b_1^2-2b_0b_1+b_0^2+a_1^2-2a_0a_1+a_0^2}
 
 - a0: pitch height from voice 1 at time point 0
 - b0: pitch height from voice 2 at time point 0
@@ -62,7 +68,7 @@ After simplification and analysing the terms given by the automatic calculation,
 [f2]: http://latex.codecogs.com/gif.latex?\int_{t}^{0}\frac{1}{2}(b_0(1-x)+b_1x)(a_0(1-x)+a_1x)dx
 [f3]: http://latex.codecogs.com/gif.latex?Volume=\frac{1}{2}(a_0b_0+\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0)|^t_0
 [f4]: http://latex.codecogs.com/gif.latex?Area=\int_{t}^{0}\sqrt((b_0 + (b_1-b_0)x)^2+(a_0 + (a_1-a_0)x)^2dx
-[f5]: http://latex.codecogs.com/gif.latex?Area=\dfrac{\left(a_0b_1-a_1b_0\right)^2\ln\left(\left|\sqrt{\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2}\sqrt{\left(\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x^2+2\left(b_0\left(b_1-b_0\right)+a_0\left(a_1-a_0\right)\right)x+b_0^2+a_0^2}+\left(\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x+b_0b_1-b_0^2+a_0\left(a_1-a_0\right)\right|\right)+\sqrt{\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2}\left(\left(\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x+b_0b_1-b_0^2+a_0\left(a_1-a_0\right)\right)\sqrt{\left(\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x^2+2\left(b_0\left(b_1-b_0\right)+a_0\left(a_1-a_0\right)\right)x+b_0^2+a_0^2}}{2\left(\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)^\frac{3}{2}}
+[f5]: http://latex.codecogs.com/gif.latex?Area=\dfrac{\left(\left(-a_0^2b_1^2+\left(4a_0^2-2a_0a_1\right)b_0b_1+\left(-a_1^2+4a_0a_1-4a_0^2\right)b_0^2\right)cos\theta^2+b_0\left(-4a_0b_1^2+\left(4a_1+4a_0\right)b_0b_1-4a_1b_0^2\right)cos\theta+a_0^2b_1^2-2a_0a_1b_0b_1+a_1^2b_0^2\right)\ln\left(\left|\sqrt{\frac{\left(\left(2\left(a_1-a_0\right)\left(b_1-b_0\right)cos\theta+\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x+\left(a_0b_1-a_1b_0\right)cos\theta+b_0b_1-b_0^2+a_0a_1-a_0^2\right)^2}{\left(-a_0^2b_1^2+\left(4a_0^2-2a_0a_1\right)b_0b_1+\left(-a_1^2+4a_0a_1-4a_0^2\right)b_0^2\right)cos\theta^2+b_0\left(-4a_0b_1^2+\left(4a_1+4a_0\right)b_0b_1-4a_1b_0^2\right)cos\theta+a_0^2b_1^2-2a_0a_1b_0b_1+a_1^2b_0^2}+1}+\frac{\left(2\left(a_1-a_0\right)\left(b_1-b_0\right)cos\theta+\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x+\left(a_0b_1-a_1b_0\right)cos\theta+b_0b_1-b_0^2+a_0a_1-a_0^2}{\sqrt{\left(-a_0^2b_1^2+\left(4a_0^2-2a_0a_1\right)b_0b_1+\left(-a_1^2+4a_0a_1-4a_0^2\right)b_0^2\right)cos\theta^2+b_0\left(-4a_0b_1^2+\left(4a_1+4a_0\right)b_0b_1-4a_1b_0^2\right)cos\theta+a_0^2b_1^2-2a_0a_1b_0b_1+a_1^2b_0^2}}\right|\right)}{2\left(2\left(a_1-a_0\right)\left(b_1-b_0\right)cos\theta+\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)\sqrt{\left(\left(2a_1-2a_0\right)b_1+\left(2a_0-2a_1\right)b_0\right)cos\theta+b_1^2-2b_0b_1+b_0^2+a_1^2-2a_0a_1+a_0^2}}+\dfrac{\sqrt{\left(-a_0^2b_1^2+\left(4a_0^2-2a_0a_1\right)b_0b_1+\left(-a_1^2+4a_0a_1-4a_0^2\right)b_0^2\right)cos\theta^2+b_0\left(-4a_0b_1^2+\left(4a_1+4a_0\right)b_0b_1-4a_1b_0^2\right)cos\theta+a_0^2b_1^2-2a_0a_1b_0b_1+a_1^2b_0^2}\left(\left(2\left(a_1-a_0\right)\left(b_1-b_0\right)cos\theta+\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x+\left(a_0b_1-a_1b_0\right)cos\theta+b_0b_1-b_0^2+a_0a_1-a_0^2\right)\sqrt{\frac{\left(\left(2\left(a_1-a_0\right)\left(b_1-b_0\right)cos\theta+\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)x+\left(a_0b_1-a_1b_0\right)cos\theta+b_0b_1-b_0^2+a_0a_1-a_0^2\right)^2}{\left(-a_0^2b_1^2+\left(4a_0^2-2a_0a_1\right)b_0b_1+\left(-a_1^2+4a_0a_1-4a_0^2\right)b_0^2\right)cos\theta^2+b_0\left(-4a_0b_1^2+\left(4a_1+4a_0\right)b_0b_1-4a_1b_0^2\right)cos\theta+a_0^2b_1^2-2a_0a_1b_0b_1+a_1^2b_0^2}+1}}{2\left(2\left(a_1-a_0\right)\left(b_1-b_0\right)cos\theta+\left(b_1-b_0\right)^2+\left(a_1-a_0\right)^2\right)\sqrt{\left(\left(2a_1-2a_0\right)b_1+\left(2a_0-2a_1\right)b_0\right)cos\theta+b_1^2-2b_0b_1+b_0^2+a_1^2-2a_0a_1+a_0^2}}
 
 ***
 
