@@ -15,7 +15,7 @@ where
 
 ![f10]
 
-[f1]: http://latex.codecogs.com/gif.latex?V=\frac{1}{2}sin^2\theta(a_0b_0+(\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0))|^t_0)
+[f1]: http://latex.codecogs.com/gif.latex?V=\frac{1}{2}sin^2\theta(a_0b_0x+(\frac{x^2}{2}a_0(b_1-b_0)+\frac{x^2}{2}b_0(a_1-a_0)+\frac{x^3}{3}(a_1-a_0)(b_1-b_0))|^t_0)
 
 [f6]:http://latex.codecogs.com/gif.latex?Area=\frac{1}{G}\left(U\ln\left(\left|\sqrt{1+\frac{(K_1x+K_2)^2}{U}}+\frac{K_1x+K_2}{\sqrt{U}}\right|\right)+(K_1x+K_2)\sqrt{U}\sqrt{\frac{(K_1x+K_2)^2}{U}+1}\right)|^t_0
 
