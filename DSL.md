@@ -5,22 +5,9 @@
 * Voice: a list of sections
 * Music: a list of voices
 
-# Functions
-Parse :: Midi -> [TimeSignature, [(pitch, ticks)]]
-
-~~Zoom :: Midi -> Config -> MusicTree
-(Encode different levels of granularity in a tree)
-(Laziness can be used here)~~
-
-CalcMass :: Tree -> Int
-
-CalcFractalDimension :: MusicTree -> CalcMass -> Float
-
-GetPatternCandidates :: Midi -> [PatternCandidates]
-
 # Extensions/Future
-## Extension on Incorporate dynamic notations? TimeSignature -> Expression
-Essentially putting weights (hidden variables) on the notes. 
+- Extension on Incorporate dynamic notations? TimeSignature -> Expression 
+- Essentially putting weights (hidden variables) on the notes. 
 
 # Archived
 
