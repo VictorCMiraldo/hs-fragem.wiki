@@ -3,22 +3,8 @@ Welcome to the hs-fragem wiki!
 Fragem provides a domain specific language (DSL) to analyse and calculate the fractal dimension of music!
 
 
-# Quick Start
-
-Installation: stack build
-
-How to import the files: EXAMPLE
-(Input format： Quantised midi files)
-
-How to get the reduction analysis: EXAMPLE
-
-How to get the fractal dimension: EXAMPLE
-
-How to get prominent patterns: EXAMPLE
-
 # Music Representation
-Vanilla: [(TimeSignature, [[Notes]])] 
-Comprehensive: [([Expression], [[Notes]])]
+[(TimeSignature, [[Notes]])] 
 
 Music piece => Voice => Sections => Measures = list of Notes
 
@@ -26,8 +12,7 @@ Music piece => Voice => Sections => Measures = list of Notes
 * Based on Local Metric
 * Based on Beat Metric
 * Based on Accent/Dynamics Data
-* Based on Transformation
-* Based on Annotation
+* Based on other annotations and analysis
 
 # Fractal Dimension
 Intuition: Fractal dimension measures the roughness of surfaces. As is often the case, by eyeballing sheet music, we see different degrees of roughness from different melodic lines. This roughness can be measured via how much details(mass) we "see" when we zoom in. To align with the visual intuition from sheet music representation, we use the Euclidean distance between notes as a measurement of mass.
