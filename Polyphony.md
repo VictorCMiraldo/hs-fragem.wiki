@@ -1,6 +1,7 @@
 To extend the fractal dimension measurement to polyphonic voices, we calculate the volume enclosed by m notes and the time axis, as illustrated here: https://goo.gl/73RJBC
 
-With the simplest case of two voices, the equation for calculating the volume and area are:
+With the simplest case of two voices, the equation for calculating the volume and area are shown in the equations below. But as we can see, the symbolic solution is error-prone. In the implementation, we use numeric solutions instead. 
+
 ![f1]
 
 ![f6]
